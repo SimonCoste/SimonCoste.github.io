@@ -16,13 +16,23 @@ In 2026, I am an invited researcher at CMAP in École Polytechnique.
 - I was invited by the talented Lloyd Chéry to talk about maths, AI and Science-fiction in his podcast [C'est plus que de la SF](https://www.cestplusquedelasf.com/podcasts/ia-mathematiques-science-fiction), still in French.
 
 
-### Autumn tour 
+### 26-27 tour 
+
+- 22 september Université de Strasbourg
+
+- 29 september Université Paris-Dauphine
+
+- 9 october AIxMaths, Institut Fourier (Grenoble)
 
 - 12 novembre Université d'Orsay
 
 - 13 novembre Paris-Santé Campus @MostlyMonteCarlo
 
 - 19 novembre Université de Clermont-Ferrand
+
+- 11 december [MEGA seminar](https://www.ceremade.dauphine.fr/dokuwiki/mega:start) @ École Polytechnique
+
+- 2 march Université de Brest UBO
 
 
 ---
