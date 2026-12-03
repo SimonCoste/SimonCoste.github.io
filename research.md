@@ -9,7 +9,7 @@ date = Date(2019, 3, 22)
 
 \toc
 
-- The 2D Coulomb Gas, big rewriting of all the 2DOCP results up to OpenAI crystallization's conjecture (soon)
+- The [2D Coulomb Gas](https://coulombgas-794b31.gitlab.io/) is my current project for understanding and rewriting in an efficient way all the 2DOCP theory, up to OpenAI crystallization's conjecture
 - [The Wasserstein cost of the Girsanov Theorem](https://arxiv.org/abs/2611.16043), not submitted (with [Lean certificate](https://gitlab.com/SimonCoste/wasserstein))
 - [The spectral edge of sparse ER digraphs](https://arxiv.org/abs/2609.18369), not submitted
 - [The Wasserstein cost of Importance Sampling](https://arxiv.org/abs/2605.30055), not submitted
