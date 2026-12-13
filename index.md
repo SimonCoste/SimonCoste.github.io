@@ -32,6 +32,8 @@ In 2026, I am an invited researcher at CMAP in École Polytechnique.
 
 - 11 december [MEGA seminar](https://www.ceremade.dauphine.fr/dokuwiki/mega:start) @ École Polytechnique
 
+- 17 december ANEDP seminar @ Université de Lille
+
 - 2 march Université de Brest UBO
 
 
