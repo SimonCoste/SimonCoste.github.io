@@ -7,8 +7,6 @@ date = Date(2019, 3, 22)
 
 # Preprints, papers, work in progress
 
-\toc
-
 - The [2D Coulomb Gas](https://coulombgas-794b31.gitlab.io/) is my current project for understanding and rewriting in an efficient way all the 2DOCP theory, up to OpenAI crystallization's conjecture
 - [The Wasserstein cost of the Girsanov Theorem](https://arxiv.org/abs/2611.16043), not submitted (with [Lean certificate](https://gitlab.com/SimonCoste/wasserstein))
 - [The spectral edge of sparse ER digraphs](https://arxiv.org/abs/2609.18369), not submitted
@@ -27,5 +25,10 @@ date = Date(2019, 3, 22)
 - [The spectral gap of sparse random digraphs](https://arxiv.org/abs/1708.00530), Annales de l'IHP
 
 A while ago, I also wrote a [survey on hyperuniformity](/assets/survey_hyperuniformity.pdf). It's now outdated: go read [Raphaël Lachièze-Rey's survey](https://arxiv.org/abs/2510.18392) instead!
+
+## Lean formalizations
+
+- [The spectral edge of sparse directed Erdős–Rényi graphs](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000135&version=1), with Yizhe Zhu
+- [Cohn–Kumar 2d conjecture](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000067&version=1), sharp planar Gaussian minorants
 
   

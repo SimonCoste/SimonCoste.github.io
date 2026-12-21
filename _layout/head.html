@@ -15,7 +15,7 @@
 
 {{isdef titlepost}}
 <div class="franklin-content">
-  {{isdef date}} <h1 class="page-title"> {{fill titlepost}} </h1> {{end}}
-  {{isdef date}} <span class="page-date"> {{fill date}} </span> {{end}}
+  <h1 class="page-title"> {{fill titlepost}} </h1>
+  {{isnotempty date}} <span class="page-date"> {{fill date}} </span> {{end}}
 </div>
 {{end}}
